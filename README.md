@@ -1,6 +1,6 @@
 # BEAMmv
 
-Live media playout for events. People on the local network send pictures and videos from a web page on their phone or laptop; each one becomes a button the operator plays out, several at once, as **fill + key** on a Blackmagic UltraStudio / DeckLink so the video switcher can key them over its own picture. By [BEAM Events](https://beamevents.com).
+Live media playout for events. People on the local network send pictures and videos from a web page on their phone or laptop; each one becomes a button the operator plays out, several at once, as **cut + fill** on a Blackmagic UltraStudio / DeckLink so the video switcher can key them over its own picture. A Stream Deck can play them too: every picture and video gets a key. By [BEAM Events](https://beamevents.com).
 
 This repository only holds the **installers and updates**.
 
@@ -13,7 +13,7 @@ Get the latest version from **[Releases](https://github.com/BEAMevents/BEAMmv/re
 ## Install
 - **Mac**: open the .dmg and drag BEAMmv into Applications (it must be in Applications to update itself). The first time, macOS asks whether BEAMmv may find devices on your local network: click **Allow**, or the upload page can't be reached.
 - **Windows**: run the Setup file (or the Portable one). The Windows installer isn't code-signed yet, so SmartScreen may warn: click **More info → Run anyway**. When Windows Firewall asks, allow BEAMmv on **private networks**, or phones can't reach the upload page.
-- For Blackmagic output install **Blackmagic Desktop Video** (blackmagicdesign.com/support), and in Desktop Video Setup give the device the two SDI outputs you want for fill and key.
+- For Blackmagic output install **Blackmagic Desktop Video** (blackmagicdesign.com/support), and in Desktop Video Setup give the device the two SDI outputs you want for cut and fill.
 
 ## Updates
 Click the version number at the top of the window. Installed copies download new versions in the background and show **Update x.y.z ready**: click it, then **Install & restart**. Nothing installs while something is on air or the Blackmagic output is on. The Windows portable version only links to the download page.
