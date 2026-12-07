@@ -18,5 +18,8 @@ Get the latest version from **[Releases](https://github.com/BEAMevents/BEAMmv/re
 ## Updates
 Click the version number at the top of the window. Installed copies download new versions in the background and show **Update x.y.z ready**: click it, then **Install & restart**. Nothing installs while something is on air or the Blackmagic output is on. The Windows portable version only links to the download page.
 
+## Bitfocus Companion
+In BEAMmv turn on **Output › Allow Bitfocus Companion**. In Companion, go to **Modules › Import module package** and choose **beam-beammv-x.y.z.tgz** from the release, then add a **BEAM Events: BEAMmv** connection with the BEAMmv computer's IP address and port 9510. Its presets give a button for every picture and video.
+
 ## Problems?
 Use **Help → Send Diagnostics to BEAM…** (or the version number at the top). It sends BEAMmv's log and a short status report to BEAM, never your pictures or videos.
