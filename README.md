@@ -1,6 +1,6 @@
 # BEAMmv
 
-Live media playout for events. People on the local network send pictures and videos from a web page on their phone or laptop; each one becomes a button the operator plays out, several at once, as **cut + fill** on a Blackmagic UltraStudio / DeckLink so the video switcher can key them over its own picture. A Stream Deck can play them too: every picture and video gets a key. By [BEAM Events](https://beamevents.com).
+Live media playout for events. People on the local network send pictures and videos from a web page on their phone or laptop; each one becomes a button the operator plays out, several at once, as **cut + fill** on a Blackmagic UltraStudio / DeckLink so the video switcher can key them over its own picture. A Stream Deck can play them too: every picture and video gets a key. Files from the computer are linked where they are, and the whole list can be saved and opened as a show file. By [BEAM Events](https://beamevents.com).
 
 This repository only holds the **installers and updates**.
 
